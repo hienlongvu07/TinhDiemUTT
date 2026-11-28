@@ -1,0 +1,10 @@
+import { cpSync, rmSync, mkdirSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+const root = new URL('../', import.meta.url);
+const src = fileURLToPath(new URL('dist/', root));
+const dest = fileURLToPath(new URL('android/app/src/main/assets/web/', root));
+if (!existsSync(new URL('dist/index.html', root))) throw new Error('Run npm run build first.');
+rmSync(dest, { recursive: true, force: true });
+mkdirSync(dest, { recursive: true });
+cpSync(src, dest, { recursive: true });
+console.log('Web assets ready for Android:', dest);

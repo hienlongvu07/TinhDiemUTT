@@ -1,0 +1,125 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 65% 66%;
+    --foreground: 240 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    --primary: 240 65% 66%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 275 54% 56%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 320 77% 78%;
+    --accent-foreground: 240 10% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 240 65% 66%;
+
+    --radius: 1rem;
+
+    /* Grade colors */
+    --grade-a: 142 76% 36%;
+    --grade-a-bg: 142 76% 94%;
+    --grade-bplus: 217 91% 60%;
+    --grade-bplus-bg: 217 91% 94%;
+    --grade-b: 188 78% 41%;
+    --grade-b-bg: 188 78% 94%;
+    --grade-cplus: 200 80% 40%;
+    --grade-cplus-bg: 200 80% 94%;
+    --grade-c: 45 93% 47%;
+    --grade-c-bg: 45 93% 94%;
+    --grade-dplus: 30 100% 50%;
+    --grade-dplus-bg: 30 100% 94%;
+    --grade-d: 0 72% 51%;
+    --grade-d-bg: 0 72% 94%;
+    --grade-f: 0 84% 30%;
+    --grade-f-bg: 0 84% 92%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(240 65% 66%) 0%, hsl(275 54% 56%) 50%, hsl(320 77% 78%) 100%);
+    --gradient-text: linear-gradient(135deg, hsl(240 65% 66%) 0%, hsl(275 54% 56%) 100%);
+    --gradient-result: linear-gradient(135deg, hsl(240 65% 66% / 0.1) 0%, hsl(275 54% 56% / 0.1) 100%);
+  }
+
+  .dark {
+    --background: 240 10% 10%;
+    --foreground: 210 40% 98%;
+    --card: 240 10% 15%;
+    --card-foreground: 210 40% 98%;
+    --popover: 240 10% 15%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 240 65% 66%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 275 54% 56%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 320 77% 78%;
+    --accent-foreground: 240 10% 10%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 240 65% 66%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-bg {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-text {
+    background: var(--gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-result {
+    background: var(--gradient-result);
+  }
+
+  .font-mono-custom {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
